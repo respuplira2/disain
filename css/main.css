@@ -1,0 +1,227 @@
+body {
+    margin: 0;
+    animation: bgColor 50s infinite;
+    height: 1000px;
+}
+
+@keyframes bgColor {
+    0%   { background-color: #374ea3; }
+    50%  { background-color: #263370;}
+    100%  { background-color: #263370; }
+}    
+    
+
+
+.block {
+    background-color: rgba(161, 133, 255, 0.445);
+    border-radius:20px ;
+    color: rgba(162, 133, 255, 0);
+    width: 150px;
+    height: 200px;
+    position: absolute;
+    left: 900px;
+    top: 200px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    transition: 0.8s;
+}
+
+.block:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgb(152, 219, 255);
+}
+
+.text {
+    position: absolute;
+    left: 925px;
+    top: 310px;
+    color: white;
+}
+
+.block2 {
+    color: #a1c4fd00;
+    background-color:rgba(162, 133, 255, 0.445) ;
+    border-radius:20px ;
+    position: absolute;
+    left: 740px;
+    top: 200px;
+    width: 150px;
+    height: 200px;
+    transition: 0.8s;
+}
+
+.block2:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgb(152, 219, 255);
+}    
+
+.text2 {
+    position: absolute;
+    left: 950px;
+    top: 270px;
+    color: white;
+    
+}
+
+.stala {
+    color: rgba(175, 159, 255, 0.698);;
+    position: absolute;
+    left: 650px;
+    border-radius: 20px;
+    transition: 0.8s;
+    font-weight: 400px;
+    font-size: 70px;
+}
+
+.stala:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgb(152, 219, 255);
+    color:rgb(175, 159, 255);
+}
+
+.text3 {
+    position: absolute;
+    left: 790px;
+    top:  270px;
+    color: white;
+}
+
+.text4 {
+    position: absolute;
+    top: 310px;
+    left: 770px;
+    color: white;
+}
+
+.block3 {
+    color: #a1c4fd00;
+    background-color:rgba(162, 133, 255, 0.445) ;
+    border-radius:20px ;
+    position: absolute;
+    left: 1060px;
+    top: 200px;
+    width: 150px;
+    height: 200px;
+    transition: 0.8s;
+}
+
+.block3:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgb(152, 219, 255);
+}    
+
+.text5 {
+    position: absolute;
+    left: 1125px;
+    top: 270px;
+    color: white;
+    z-index: 2;
+}
+
+.text6 {
+    position:absolute ;
+    left: 1080px;
+    top: 310px;
+    color: white;
+}
+
+.slovo {
+    position:absolute ;
+    left: 850px;
+    top: 120px;
+    font-size: 30px;
+    color: rgba(175, 159, 255, 0.698);
+    transition: 0.8s;
+    border-radius: 20px;
+}
+
+.slovo:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgb(152, 219, 255);
+    color: rgb(175, 159, 255);
+}
+
+.kno {
+    position: absolute;
+    left: 910px;
+    top: 450px;
+    background-color: rgba(84, 207, 255, 0.646);
+    border-radius:50px ;
+    width: 125px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    transition: 0.8s;
+    border: 3px solid rgb(152, 219, 255);
+}
+
+.kno:hover {
+    transition: 0.8s;
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgb(152, 219, 255);
+    border: 3px solid rgba(152, 219, 255, 0.646);
+    background-color: rgb(84, 207, 255);;
+}
+
+.menu {
+    position: fixed;
+    width: 1500px;
+    background-color: #4a5ea7ac;
+    border: 1px solid rgba(152, 219, 255, 0.646);
+    transition: 0.8s;
+    border-radius: 50px;
+    color: rgba(0, 255, 255, 0);
+    left: 200px;
+    height: 50px;
+}
+
+.silkaf {
+    position: fixed;
+    left: 1300px;
+    font-size: 30px;
+    top: 25px;
+    color: white;
+    cursor: pointer;
+    transition: 0.8s;
+    text-decoration: none;
+}
+
+.silkaf:hover {
+    color: #3d4873;
+    transition: 0.8s;
+}
+
+.nad {
+    position: fixed;
+    left: 240px;
+    font-size: 30px;
+    top: 25px;
+    color: white;
+    cursor: pointer;
+    transition: 0.8s;
+}
+
+.nad:hover {
+    color: #3d4873;
+    transition: 0.8s;
+}
+
+.silka {
+    position: fixed;
+    left: 900px;
+    font-size: 30px;
+    top: 25px;
+    color: white;
+    cursor: pointer;
+    transition: 0.8s;
+    text-decoration: none;
+}
+
+.silka:hover {
+    color: #3d4873;
+    transition: 0.8s;
+}
